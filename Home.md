@@ -8,4 +8,4 @@ TEIで構造化したテクストはXMLとして色々扱うことができま�
 
 視覚化ツール：
 
-- [発話と固有名詞を抽出して表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/display_dazai.html)
+- [発話<said who="">と固有名詞<persName corresp="">を抽出して表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/display_dazai.html)
