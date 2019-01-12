@@ -1,6 +1,6 @@
 Welcome to the aozora_tei wiki!
 
-青空文庫テキストをより便利にする（機械可読性を高める）ためのプロジェクトです。
+青空文庫テキストをより便利にする（機械可読性を高める）ための勉強会兼プロジェクトです。
 
 [TEI P5 Guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html)に準拠したタグをつけて構造化することを目指しますが、TEI P5ではどうしても足りないタグがある場合には対応を検討します。
 
