@@ -4,11 +4,22 @@ Welcome to the aozora_tei wiki!
 
 [TEI P5 Guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html)に準拠したタグをつけて構造化することを目指しますが、TEI P5ではどうしても足りないタグがある場合には対応を検討します。
 
-ファイル名は、「青空文庫の図書カード番号_tei.xml」としてください。
+ファイル名とファイルの置き場
 
-TEI化途中のファイルで、とりあえず共有したいという場合は https://github.com/TEI-EAJ/aozora_tei/tree/master/data/draft の目指すレベルのフォルダに置いてください。
+* ファイル名は、「青空文庫の図書カード番号_tei.xml」としてください。
+* TEI化途中のファイルで、とりあえず共有したいという場合は https://github.com/TEI-EAJ/aozora_tei/tree/master/data/draft の目指すレベルのフォルダに置いてください。
+* 完成版（と自分が思ったもの）は、https://github.com/TEI-EAJ/aozora_tei/tree/master/data/complete の該当するレベルのフォルダに置いてください。
 
-完成版（と自分が思ったもの）は、https://github.com/TEI-EAJ/aozora_tei/tree/master/data/complete の該当するレベルのフォルダに置いてください。
+**青空文庫の入力・校正者と底本情報についてはTEI headerでの記述の仕方をそろえましょう。**詳しくは、既存のTEI化ファイルのヘッダをご覧ください。
+
+**構造化の深度**は Best Practice for TEI in Libraries の Level 2～5 で行います。 http://www.tei-c.org/SIG/Libraries/teiinlibraries/4.0.0/bptl-driver.html
+
+各レベルは、大体以下のような深さになります。
+
+* Level2. 青空文庫テクストとほぼ同じ深さ。<p>等による段落分け等の文書全体のツリー構造化は行わない。
+* Level3. 段落(&lt;p&gt;)・短歌・俳句(&lt;&gt;>, &lt;lg&gt;)など、ごく基本的な単位で全体をマークアップしてツリー構造化
+* Level4. 固有表現など、やや深く利便性を高めたマークアップ
+* Level5. 学術編集版（≒校訂テクスト）や言語コーパス等、特定の用途に特化した深いマークアップ
 
 TEIで構造化したテクストはXMLとして色々扱うことができますので、対応ツールも少しずつ集めてご紹介します。
 
