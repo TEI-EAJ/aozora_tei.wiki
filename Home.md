@@ -26,3 +26,4 @@ TEIで構造化したテクストはXMLとして色々扱うことができま�
 視覚化ツール：
 
 - [発話&lt;said who=""&gt;と固有名詞&lt;persName corresp=""&gt;を抽出して表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/display_dazai.html)
+- [台詞&lt;sp who=""&gt;と固有名詞&lt;persName corresp=""&gt;を抽出して戯曲をLINE風チャット画面で表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/performance_texts/line.html)
