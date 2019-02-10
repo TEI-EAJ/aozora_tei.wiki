@@ -9,6 +9,7 @@ Welcome to the aozora_tei wiki!
 * ファイル名は、「青空文庫の図書カード番号_tei.xml」としてください。
 * TEI化途中のファイルで、とりあえず共有したいという場合は https://github.com/TEI-EAJ/aozora_tei/tree/master/data/draft の目指すレベルのフォルダに置いてください。
 * 完成版（と自分が思ったもの）は、https://github.com/TEI-EAJ/aozora_tei/tree/master/data/complete の該当するレベルのフォルダに置いてください。
+* 中村覚氏による自動TEI化ファイルから始めていただくことも可能ですのでぜひご覧ください。 https://github.com/TEI-EAJ/auto_aozora_tei
 
 **青空文庫の入力・校正者と底本情報**についてはTEI headerでの記述の仕方をそろえましょう。詳しくは、既存のTEI化ファイルのヘッダをご覧ください。
 
