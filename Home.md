@@ -4,13 +4,18 @@ Welcome to the aozora_tei wiki!
 
 [TEI P5 Guidelines](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html)に準拠したタグをつけて構造化することを目指しますが、TEI P5ではどうしても足りないタグがある場合には対応を検討します。
 
+**作品の選び方**
+
+* 青空文庫 https://www.aozora.gr.jp/ のページから作品をお選びください。
+* すでにTEI化がなされているかどうかは、作業状況 https://tei-eaj.github.io/aozora_tei/tools/lod/progress.html をご確認ください。
+* 作品の文字数を含めて確認したい場合には https://tei-eaj.github.io/aozora_tei/tools/lod/search.html をご確認ください。
+* 作品が決まりましたら、中村覚氏による自動TEI化ファイルから始めていただくことも可能ですのでぜひご覧ください。 https://github.com/TEI-EAJ/auto_aozora_tei
+
 **ファイル名とファイルの置き場**
 
 * ファイル名は、「青空文庫の図書カード番号_tei.xml」としてください。
 * TEI化途中のファイルで、とりあえず共有したいという場合は https://github.com/TEI-EAJ/aozora_tei/tree/master/data/draft の目指すレベルのフォルダに置いてください。
 * 完成版（と自分が思ったもの）は、https://github.com/TEI-EAJ/aozora_tei/tree/master/data/complete の該当するレベルのフォルダに置いてください。
-* 中村覚氏による自動TEI化ファイルから始めていただくことも可能ですのでぜひご覧ください。 https://github.com/TEI-EAJ/auto_aozora_tei
-* 作業状況は https://tei-eaj.github.io/aozora_tei/tools/lod/progress.html をご確認ください。
 
 **青空文庫の入力・校正者と底本情報**についてはTEI headerでの記述の仕方をそろえましょう。詳しくは、既存のTEI化ファイルのヘッダをご覧ください。
 
