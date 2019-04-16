@@ -30,7 +30,11 @@ Welcome to the aozora_tei wiki!
 
 TEIで構造化したテクストはXMLとして色々扱うことができますので、対応ツールも少しずつ集めてご紹介します。
 
-視覚化ツール：
+**マークアップの方法例**
+
+[日本語向けTEIガイドライン（作成中・試行版）](https://github.com/TEI-EAJ/jp_guidelines/wiki)をご覧ください。
+
+**視覚化ツール**
 
 - [発話&lt;said who=""&gt;と固有名詞&lt;persName corresp=""&gt;を抽出して表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/display_dazai.html)
 - [CETEIcean: TEI in HTML5 Custom Elementsを用いて表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/cetei.html)
