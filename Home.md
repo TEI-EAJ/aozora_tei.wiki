@@ -42,3 +42,9 @@ TEIで構造化したテクストはXMLとして色々扱うことができま�
 - [台詞&lt;sp who=""&gt;と固有名詞&lt;persName corresp=""&gt;を抽出して戯曲を表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/performance_texts/said.html)
 - [&lt;correspDesc&gt;を用いて書簡の送受信を可視化する](https://tei-eaj.github.io/aozora_tei/tools/visualization/letters/map.html)
 - [&lt;surface&gt;を用いてTEIとIIIFを関連付ける](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/)
+
+# 「TEIで青空文庫」勉強会
+
+2週間に一回程度、初心者にも優しい「TEIで青空文庫」勉強会を開催しています。Zoomでネットから参加もできますのでよかったらぜひご参加ください!
+
+詳細は[Facebook イベントページ](https://www.facebook.com/groups/2165074817079710/events/)をご確認ください。
