@@ -42,7 +42,10 @@ TEIで構造化したテクストはXMLとして色々扱うことができま�
 - [台詞&lt;sp who=""&gt;と固有名詞&lt;persName corresp=""&gt;を抽出して戯曲を表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/performance_texts/said.html)
 - [&lt;correspDesc&gt;を用いて書簡の送受信を可視化する](https://tei-eaj.github.io/aozora_tei/tools/visualization/letters/map.html)
 - [&lt;surface&gt;を用いてTEIとIIIFを関連付ける](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/)
+
+# 視覚化例
 - [Parallel Textを使って絵入源氏物語を閲覧する](https://tei-eaj.github.io/parallel_text_viewer/app/#/?u=https://tei-eaj.github.io/parallel_text_viewer/data/pt/config.json)
+- [TEIに準拠した、源氏物語大成における校異情報のデジタル化と集約](http://www.dhii.jp/nagasaki/v-machine/samples/genji2.html)
 
 # 青空文庫でTEI勉強会
 
