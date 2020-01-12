@@ -47,6 +47,7 @@ TEIで構造化したテクストはXMLとして色々扱うことができま�
 # 視覚化例
 - [Parallel Textを使って絵入源氏物語を閲覧する](https://tei-eaj.github.io/parallel_text_viewer/app/#/?u=https://tei-eaj.github.io/parallel_text_viewer/data/pt/config.json)
 - [TEIに準拠した、源氏物語大成における校異情報のデジタル化と集約](http://www.dhii.jp/nagasaki/v-machine/samples/genji2.html)
+- [IIIF v3を用いた、音声へのアノテーション](http://www.kanzaki.com/works/2016/pub/image-annotator?u=https://api.myjson.com/bins/18fzku)
 
 # 青空文庫でTEI勉強会
 
