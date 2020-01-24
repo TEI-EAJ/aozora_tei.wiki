@@ -37,9 +37,12 @@ TEIで構造化したテクストはXMLとして色々扱うことができま�
 # 視覚化ツール
 
 - [発話&lt;said who=""&gt;と固有名詞&lt;persName corresp=""&gt;を抽出して表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/display_dazai.html)
-- [CETEIcean: TEI in HTML5 Custom Elementsを用いて表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/cetei.html)
+
 - [台詞&lt;sp who=""&gt;を用いて戯曲をLINE風チャット画面で表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/performance_texts/line.html)
-- [台詞&lt;sp who=""&gt;と固有名詞&lt;persName corresp=""&gt;を抽出して戯曲を表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/performance_texts/said.html)
+
+- [発話内容や固有名詞を可視化する](https://tei-eaj.github.io/tei_viewer/)
+   - 【old】[CETEIcean: TEI in HTML5 Custom Elementsを用いて表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/cetei.html)
+   - 【old】[台詞&lt;sp who=""&gt;と固有名詞&lt;persName corresp=""&gt;を抽出して戯曲を表示する](https://tei-eaj.github.io/aozora_tei/tools/visualization/performance_texts/said.html)
 - [&lt;correspDesc&gt;を用いて書簡の送受信を可視化する](https://tei-eaj.github.io/aozora_tei/tools/visualization/letters/map.html)
 - [&lt;surface&gt;を用いてTEIとIIIFを関連付ける](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/)
 - [校本風異文可視化ツール](https://tei-eaj.github.io/koui)
